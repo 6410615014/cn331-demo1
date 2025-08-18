@@ -1,0 +1,38 @@
+p {
+    color: blueviolet;
+    font-size: 20px;
+}
+div > b >p {
+    color: hotpink;
+    border-color: brown;
+    border-style: solid;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    background-color: lightyellow;
+}
+div p {
+    color: skyblue;
+}
+
+p.test {
+    color: white;
+    font-size: 30px;
+    border-style: solid;
+    border-color: black;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    background-color: lightsteelblue;
+    text-transform: uppercase;
+}
+#testID {
+    font-size: 30px;
+    font-weight: bold;
+    font-family: cursive;
+    text-transform: capitalize;
+}
+li:nth-child(odd){
+    color: green;
+    font-size: 20px;
+}
